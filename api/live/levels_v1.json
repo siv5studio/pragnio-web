@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "packVersion": 2,
-  "updatedAt": "2026-12-25",
+  "packVersion": 4,
+  "updatedAt": "2026-12-30",
   "puzzles": [
-  {
+    {
     "id": "NP115",
     "category": "number_pattern",
     "difficulty": 3,
@@ -838,6 +838,5381 @@
       "Third column: 9, 12, 15."
     ],
     "explanation": "The third column increases by 3, so the missing value is 15."
+  },
+  {
+    "id": "NP120",
+    "category": "number_pattern",
+    "difficulty": 1,
+    "question": {
+      "type": "sequence",
+      "values": [
+        7,
+        11,
+        15,
+        19,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 25
+      },
+      {
+        "id": "B",
+        "value": 23
+      },
+      {
+        "id": "C",
+        "value": 18
+      },
+      {
+        "id": "D",
+        "value": 21
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Compare the gaps between neighboring terms.",
+      "The difference stays constant at 4."
+    ],
+    "solutionSteps": [
+      "11 - 7 = 4",
+      "15 - 11 = 4",
+      "19 - 15 = 4",
+      "19 + 4 = 23"
+    ],
+    "explanation": "The sequence increases by 4 each step."
+  },
+  {
+    "id": "NP121",
+    "category": "number_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "sequence",
+      "values": [
+        3,
+        8,
+        15,
+        24,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 30
+      },
+      {
+        "id": "B",
+        "value": 37
+      },
+      {
+        "id": "C",
+        "value": 33
+      },
+      {
+        "id": "D",
+        "value": 35
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Find the differences between consecutive terms.",
+      "The gaps are 5, 7, 9, so the next gap is 11."
+    ],
+    "solutionSteps": [
+      "8 - 3 = 5",
+      "15 - 8 = 7",
+      "24 - 15 = 9",
+      "The next difference is 11.",
+      "24 + 11 = 35"
+    ],
+    "explanation": "The differences increase by 2 each time."
+  },
+  {
+    "id": "NP122",
+    "category": "number_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "sequence",
+      "values": [
+        4,
+        12,
+        36,
+        108,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 322
+      },
+      {
+        "id": "B",
+        "value": 326
+      },
+      {
+        "id": "C",
+        "value": 319
+      },
+      {
+        "id": "D",
+        "value": 324
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Check for a repeated multiplication.",
+      "Each term is three times the previous one."
+    ],
+    "solutionSteps": [
+      "4 × 3 = 12",
+      "12 × 3 = 36",
+      "36 × 3 = 108",
+      "108 × 3 = 324"
+    ],
+    "explanation": "Each term is multiplied by 3."
+  },
+  {
+    "id": "NP123",
+    "category": "number_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "sequence",
+      "values": [
+        81,
+        27,
+        9,
+        3,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": -4
+      },
+      {
+        "id": "B",
+        "value": 1
+      },
+      {
+        "id": "C",
+        "value": 3
+      },
+      {
+        "id": "D",
+        "value": -1
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Look for a repeated division.",
+      "Each term is one-third of the previous term."
+    ],
+    "solutionSteps": [
+      "81 ÷ 3 = 27",
+      "27 ÷ 3 = 9",
+      "9 ÷ 3 = 3",
+      "3 ÷ 3 = 1"
+    ],
+    "explanation": "Each term is divided by 3."
+  },
+  {
+    "id": "NP124",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        1,
+        8,
+        27,
+        64,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 125
+      },
+      {
+        "id": "B",
+        "value": 123
+      },
+      {
+        "id": "C",
+        "value": 127
+      },
+      {
+        "id": "D",
+        "value": 120
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Think of numbers multiplied by themselves three times.",
+      "The terms are 1³, 2³, 3³, and 4³."
+    ],
+    "solutionSteps": [
+      "1³ = 1",
+      "2³ = 8",
+      "3³ = 27",
+      "4³ = 64",
+      "5³ = 125"
+    ],
+    "explanation": "The sequence contains consecutive cubes."
+  },
+  {
+    "id": "NP125",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        2,
+        6,
+        12,
+        20,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 25
+      },
+      {
+        "id": "B",
+        "value": 32
+      },
+      {
+        "id": "C",
+        "value": 28
+      },
+      {
+        "id": "D",
+        "value": 30
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Look at each term as a product of two consecutive numbers.",
+      "The products are 1×2, 2×3, 3×4, and 4×5."
+    ],
+    "solutionSteps": [
+      "1 × 2 = 2",
+      "2 × 3 = 6",
+      "3 × 4 = 12",
+      "4 × 5 = 20",
+      "5 × 6 = 30"
+    ],
+    "explanation": "Each term is the product of two consecutive integers."
+  },
+  {
+    "id": "NP126",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        5,
+        9,
+        17,
+        33,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 67
+      },
+      {
+        "id": "B",
+        "value": 65
+      },
+      {
+        "id": "C",
+        "value": 63
+      },
+      {
+        "id": "D",
+        "value": 60
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Compare each term with twice the previous term.",
+      "Double the previous term, then subtract 1."
+    ],
+    "solutionSteps": [
+      "5 × 2 - 1 = 9",
+      "9 × 2 - 1 = 17",
+      "17 × 2 - 1 = 33",
+      "33 × 2 - 1 = 65"
+    ],
+    "explanation": "Each term is twice the previous term minus 1."
+  },
+  {
+    "id": "NP127",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        10,
+        13,
+        26,
+        29,
+        58,
+        61,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 122
+      },
+      {
+        "id": "B",
+        "value": 120
+      },
+      {
+        "id": "C",
+        "value": 117
+      },
+      {
+        "id": "D",
+        "value": 124
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "There are two operations alternating.",
+      "Add 3, then multiply by 2, and repeat."
+    ],
+    "solutionSteps": [
+      "10 + 3 = 13",
+      "13 × 2 = 26",
+      "26 + 3 = 29",
+      "29 × 2 = 58",
+      "58 + 3 = 61",
+      "61 × 2 = 122"
+    ],
+    "explanation": "The operations alternate between adding 3 and multiplying by 2."
+  },
+  {
+    "id": "NP128",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        2,
+        5,
+        10,
+        17,
+        26,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 32
+      },
+      {
+        "id": "B",
+        "value": 39
+      },
+      {
+        "id": "C",
+        "value": 37
+      },
+      {
+        "id": "D",
+        "value": 35
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Calculate the differences.",
+      "The differences are consecutive odd numbers."
+    ],
+    "solutionSteps": [
+      "5 - 2 = 3",
+      "10 - 5 = 5",
+      "17 - 10 = 7",
+      "26 - 17 = 9",
+      "The next difference is 11.",
+      "26 + 11 = 37"
+    ],
+    "explanation": "The gaps increase by 2, starting at 3."
+  },
+  {
+    "id": "NP129",
+    "category": "number_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "sequence",
+      "values": [
+        1,
+        2,
+        3,
+        5,
+        8,
+        13,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 21
+      },
+      {
+        "id": "B",
+        "value": 19
+      },
+      {
+        "id": "C",
+        "value": 23
+      },
+      {
+        "id": "D",
+        "value": 16
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Look at pairs of neighboring terms.",
+      "Add the previous two numbers to get the next."
+    ],
+    "solutionSteps": [
+      "1 + 2 = 3",
+      "2 + 3 = 5",
+      "3 + 5 = 8",
+      "5 + 8 = 13",
+      "8 + 13 = 21"
+    ],
+    "explanation": "This is a Fibonacci-style sequence."
+  },
+  {
+    "id": "NP130",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        100,
+        95,
+        85,
+        70,
+        50,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 25
+      },
+      {
+        "id": "B",
+        "value": 27
+      },
+      {
+        "id": "C",
+        "value": 23
+      },
+      {
+        "id": "D",
+        "value": 20
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Look at how much is subtracted each time.",
+      "The amount subtracted increases by 5."
+    ],
+    "solutionSteps": [
+      "100 - 5 = 95",
+      "95 - 10 = 85",
+      "85 - 15 = 70",
+      "70 - 20 = 50",
+      "50 - 25 = 25"
+    ],
+    "explanation": "The subtracted amount increases by 5 each step."
+  },
+  {
+    "id": "NP131",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        6,
+        12,
+        11,
+        22,
+        21,
+        42,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 43
+      },
+      {
+        "id": "B",
+        "value": 36
+      },
+      {
+        "id": "C",
+        "value": 39
+      },
+      {
+        "id": "D",
+        "value": 41
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "The operations switch back and forth.",
+      "Double a term, then subtract 1."
+    ],
+    "solutionSteps": [
+      "6 × 2 = 12",
+      "12 - 1 = 11",
+      "11 × 2 = 22",
+      "22 - 1 = 21",
+      "21 × 2 = 42",
+      "42 - 1 = 41"
+    ],
+    "explanation": "The sequence alternates between multiplying by 2 and subtracting 1."
+  },
+  {
+    "id": "NP132",
+    "category": "number_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "sequence",
+      "values": [
+        9,
+        16,
+        25,
+        36,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 51
+      },
+      {
+        "id": "B",
+        "value": 44
+      },
+      {
+        "id": "C",
+        "value": 47
+      },
+      {
+        "id": "D",
+        "value": 49
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Recognize square numbers.",
+      "The bases are 3, 4, 5, 6, then 7."
+    ],
+    "solutionSteps": [
+      "3² = 9",
+      "4² = 16",
+      "5² = 25",
+      "6² = 36",
+      "7² = 49"
+    ],
+    "explanation": "The sequence contains consecutive square numbers."
+  },
+  {
+    "id": "NP133",
+    "category": "number_pattern",
+    "difficulty": 1,
+    "question": {
+      "type": "sequence",
+      "values": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 66
+      },
+      {
+        "id": "B",
+        "value": 64
+      },
+      {
+        "id": "C",
+        "value": 59
+      },
+      {
+        "id": "D",
+        "value": 62
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Check the ratio between consecutive terms.",
+      "Every term is twice the previous one."
+    ],
+    "solutionSteps": [
+      "2 × 2 = 4",
+      "4 × 2 = 8",
+      "8 × 2 = 16",
+      "16 × 2 = 32",
+      "32 × 2 = 64"
+    ],
+    "explanation": "The sequence doubles each time."
+  },
+  {
+    "id": "NP134",
+    "category": "number_pattern",
+    "difficulty": 1,
+    "question": {
+      "type": "sequence",
+      "values": [
+        50,
+        45,
+        40,
+        35,
+        30,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 25
+      },
+      {
+        "id": "B",
+        "value": 20
+      },
+      {
+        "id": "C",
+        "value": 27
+      },
+      {
+        "id": "D",
+        "value": 23
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Compare neighboring terms.",
+      "The sequence decreases by a fixed amount."
+    ],
+    "solutionSteps": [
+      "50 - 5 = 45",
+      "45 - 5 = 40",
+      "40 - 5 = 35",
+      "35 - 5 = 30",
+      "30 - 5 = 25"
+    ],
+    "explanation": "Subtract 5 at every step."
+  },
+  {
+    "id": "NP135",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        3,
+        7,
+        15,
+        31,
+        63,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 129
+      },
+      {
+        "id": "B",
+        "value": 125
+      },
+      {
+        "id": "C",
+        "value": 127
+      },
+      {
+        "id": "D",
+        "value": 122
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Double each term and compare with the next.",
+      "The extra amount is always 1."
+    ],
+    "solutionSteps": [
+      "3 × 2 + 1 = 7",
+      "7 × 2 + 1 = 15",
+      "15 × 2 + 1 = 31",
+      "31 × 2 + 1 = 63",
+      "63 × 2 + 1 = 127"
+    ],
+    "explanation": "Each term is twice the previous term plus 1."
+  },
+  {
+    "id": "NP136",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        4,
+        9,
+        19,
+        39,
+        79,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 154
+      },
+      {
+        "id": "B",
+        "value": 161
+      },
+      {
+        "id": "C",
+        "value": 157
+      },
+      {
+        "id": "D",
+        "value": 159
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Check twice each term.",
+      "Each next term is one more than the double."
+    ],
+    "solutionSteps": [
+      "4 × 2 + 1 = 9",
+      "9 × 2 + 1 = 19",
+      "19 × 2 + 1 = 39",
+      "39 × 2 + 1 = 79",
+      "79 × 2 + 1 = 159"
+    ],
+    "explanation": "The rule is ×2 + 1."
+  },
+  {
+    "id": "NP137",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        1,
+        4,
+        10,
+        20,
+        35,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 58
+      },
+      {
+        "id": "B",
+        "value": 51
+      },
+      {
+        "id": "C",
+        "value": 56
+      },
+      {
+        "id": "D",
+        "value": 54
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Find the differences between terms.",
+      "The differences are triangular numbers."
+    ],
+    "solutionSteps": [
+      "4 - 1 = 3",
+      "10 - 4 = 6",
+      "20 - 10 = 10",
+      "35 - 20 = 15",
+      "The next difference is 21.",
+      "35 + 21 = 56"
+    ],
+    "explanation": "The sequence adds consecutive triangular numbers."
+  },
+  {
+    "id": "NP138",
+    "category": "number_pattern",
+    "difficulty": 1,
+    "question": {
+      "type": "sequence",
+      "values": [
+        64,
+        32,
+        16,
+        8,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 2
+      },
+      {
+        "id": "B",
+        "value": 6
+      },
+      {
+        "id": "C",
+        "value": -1
+      },
+      {
+        "id": "D",
+        "value": 4
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Check whether each term is half the previous one.",
+      "The sequence keeps halving."
+    ],
+    "solutionSteps": [
+      "64 ÷ 2 = 32",
+      "32 ÷ 2 = 16",
+      "16 ÷ 2 = 8",
+      "8 ÷ 2 = 4"
+    ],
+    "explanation": "Each term is half the previous term."
+  },
+  {
+    "id": "NP139",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        11,
+        22,
+        21,
+        42,
+        41,
+        82,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 79
+      },
+      {
+        "id": "B",
+        "value": 76
+      },
+      {
+        "id": "C",
+        "value": 83
+      },
+      {
+        "id": "D",
+        "value": 81
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Look for a repeating pair of operations.",
+      "Multiply by 2, then subtract 1."
+    ],
+    "solutionSteps": [
+      "11 × 2 = 22",
+      "22 - 1 = 21",
+      "21 × 2 = 42",
+      "42 - 1 = 41",
+      "41 × 2 = 82",
+      "82 - 1 = 81"
+    ],
+    "explanation": "The sequence alternates ×2 and −1."
+  },
+  {
+    "id": "NP140",
+    "category": "number_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "sequence",
+      "values": [
+        2,
+        3,
+        5,
+        8,
+        12,
+        17,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 21
+      },
+      {
+        "id": "B",
+        "value": 18
+      },
+      {
+        "id": "C",
+        "value": 23
+      },
+      {
+        "id": "D",
+        "value": 25
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Calculate the consecutive differences.",
+      "The amount added increases by 1 each time."
+    ],
+    "solutionSteps": [
+      "3 - 2 = 1",
+      "5 - 3 = 2",
+      "8 - 5 = 3",
+      "12 - 8 = 4",
+      "17 - 12 = 5",
+      "The next difference is 6.",
+      "17 + 6 = 23"
+    ],
+    "explanation": "Add consecutive counting numbers."
+  },
+  {
+    "id": "NP141",
+    "category": "number_pattern",
+    "difficulty": 1,
+    "question": {
+      "type": "sequence",
+      "values": [
+        7,
+        14,
+        28,
+        56,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 107
+      },
+      {
+        "id": "B",
+        "value": 110
+      },
+      {
+        "id": "C",
+        "value": 112
+      },
+      {
+        "id": "D",
+        "value": 114
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Compare each number to the one before it.",
+      "Every number is doubled."
+    ],
+    "solutionSteps": [
+      "7 × 2 = 14",
+      "14 × 2 = 28",
+      "28 × 2 = 56",
+      "56 × 2 = 112"
+    ],
+    "explanation": "The sequence doubles at every step."
+  },
+  {
+    "id": "NP142",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        2,
+        9,
+        28,
+        65,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 126
+      },
+      {
+        "id": "B",
+        "value": 128
+      },
+      {
+        "id": "C",
+        "value": 121
+      },
+      {
+        "id": "D",
+        "value": 124
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Compare the terms with cube numbers.",
+      "Each term is one more than a cube."
+    ],
+    "solutionSteps": [
+      "1³ + 1 = 2",
+      "2³ + 1 = 9",
+      "3³ + 1 = 28",
+      "4³ + 1 = 65",
+      "5³ + 1 = 126"
+    ],
+    "explanation": "Each term is one more than the corresponding cube."
+  },
+  {
+    "id": "NP143",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        30,
+        28,
+        24,
+        18,
+        10,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 2
+      },
+      {
+        "id": "B",
+        "value": -5
+      },
+      {
+        "id": "C",
+        "value": -2
+      },
+      {
+        "id": "D",
+        "value": 0
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Look at the decreasing gaps.",
+      "The amount subtracted increases by 2."
+    ],
+    "solutionSteps": [
+      "30 - 2 = 28",
+      "28 - 4 = 24",
+      "24 - 6 = 18",
+      "18 - 8 = 10",
+      "10 - 10 = 0"
+    ],
+    "explanation": "Subtract consecutive even numbers."
+  },
+  {
+    "id": "NP144",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        4,
+        6,
+        12,
+        14,
+        28,
+        30,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 62
+      },
+      {
+        "id": "B",
+        "value": 58
+      },
+      {
+        "id": "C",
+        "value": 55
+      },
+      {
+        "id": "D",
+        "value": 60
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Two operations repeat in turn.",
+      "Add 2, then double."
+    ],
+    "solutionSteps": [
+      "4 + 2 = 6",
+      "6 × 2 = 12",
+      "12 + 2 = 14",
+      "14 × 2 = 28",
+      "28 + 2 = 30",
+      "30 × 2 = 60"
+    ],
+    "explanation": "The sequence alternates +2 and ×2."
+  },
+  {
+    "id": "NP145",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        8,
+        13,
+        21,
+        34,
+        55,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 89
+      },
+      {
+        "id": "B",
+        "value": 91
+      },
+      {
+        "id": "C",
+        "value": 84
+      },
+      {
+        "id": "D",
+        "value": 87
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Try adding neighboring terms.",
+      "The next term is formed from the last two."
+    ],
+    "solutionSteps": [
+      "8 + 13 = 21",
+      "13 + 21 = 34",
+      "21 + 34 = 55",
+      "34 + 55 = 89"
+    ],
+    "explanation": "This is a Fibonacci-style sequence."
+  },
+  {
+    "id": "NP146",
+    "category": "number_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "sequence",
+      "values": [
+        1,
+        3,
+        6,
+        10,
+        15,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 23
+      },
+      {
+        "id": "B",
+        "value": 16
+      },
+      {
+        "id": "C",
+        "value": 21
+      },
+      {
+        "id": "D",
+        "value": 19
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Compare consecutive differences.",
+      "The amount added increases by 1 each time."
+    ],
+    "solutionSteps": [
+      "1 + 2 = 3",
+      "3 + 3 = 6",
+      "6 + 4 = 10",
+      "10 + 5 = 15",
+      "15 + 6 = 21"
+    ],
+    "explanation": "These are triangular numbers."
+  },
+  {
+    "id": "NP147",
+    "category": "number_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "sequence",
+      "values": [
+        5,
+        15,
+        45,
+        135,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 400
+      },
+      {
+        "id": "B",
+        "value": 403
+      },
+      {
+        "id": "C",
+        "value": 405
+      },
+      {
+        "id": "D",
+        "value": 407
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Look for a constant multiplication factor.",
+      "Each term is three times the previous term."
+    ],
+    "solutionSteps": [
+      "5 × 3 = 15",
+      "15 × 3 = 45",
+      "45 × 3 = 135",
+      "135 × 3 = 405"
+    ],
+    "explanation": "Multiply by 3 at every step."
+  },
+  {
+    "id": "NP148",
+    "category": "number_pattern",
+    "difficulty": 1,
+    "question": {
+      "type": "sequence",
+      "values": [
+        90,
+        81,
+        72,
+        63,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 56
+      },
+      {
+        "id": "B",
+        "value": 49
+      },
+      {
+        "id": "C",
+        "value": 52
+      },
+      {
+        "id": "D",
+        "value": 54
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Find the difference between terms.",
+      "The difference is consistently 9."
+    ],
+    "solutionSteps": [
+      "90 - 9 = 81",
+      "81 - 9 = 72",
+      "72 - 9 = 63",
+      "63 - 9 = 54"
+    ],
+    "explanation": "Subtract 9 each time."
+  },
+  {
+    "id": "NP149",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        2,
+        5,
+        11,
+        23,
+        47,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 93
+      },
+      {
+        "id": "B",
+        "value": 95
+      },
+      {
+        "id": "C",
+        "value": 90
+      },
+      {
+        "id": "D",
+        "value": 97
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Double each term and check the next.",
+      "The rule adds 1 after doubling."
+    ],
+    "solutionSteps": [
+      "2 × 2 + 1 = 5",
+      "5 × 2 + 1 = 11",
+      "11 × 2 + 1 = 23",
+      "23 × 2 + 1 = 47",
+      "47 × 2 + 1 = 95"
+    ],
+    "explanation": "Each term follows ×2 + 1."
+  },
+  {
+    "id": "NP150",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        12,
+        10,
+        20,
+        18,
+        36,
+        34,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 66
+      },
+      {
+        "id": "B",
+        "value": 68
+      },
+      {
+        "id": "C",
+        "value": 63
+      },
+      {
+        "id": "D",
+        "value": 70
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Watch for two alternating operations.",
+      "Subtract 2, then multiply by 2."
+    ],
+    "solutionSteps": [
+      "12 - 2 = 10",
+      "10 × 2 = 20",
+      "20 - 2 = 18",
+      "18 × 2 = 36",
+      "36 - 2 = 34",
+      "34 × 2 = 68"
+    ],
+    "explanation": "The operations alternate between −2 and ×2."
+  },
+  {
+    "id": "NP151",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        6,
+        11,
+        18,
+        27,
+        38,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 46
+      },
+      {
+        "id": "B",
+        "value": 49
+      },
+      {
+        "id": "C",
+        "value": 53
+      },
+      {
+        "id": "D",
+        "value": 51
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Calculate the gaps.",
+      "The gaps are consecutive odd numbers."
+    ],
+    "solutionSteps": [
+      "11 - 6 = 5",
+      "18 - 11 = 7",
+      "27 - 18 = 9",
+      "38 - 27 = 11",
+      "The next gap is 13.",
+      "38 + 13 = 51"
+    ],
+    "explanation": "The differences increase by 2 each time."
+  },
+  {
+    "id": "NP152",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        121,
+        100,
+        81,
+        64,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 49
+      },
+      {
+        "id": "B",
+        "value": 44
+      },
+      {
+        "id": "C",
+        "value": 47
+      },
+      {
+        "id": "D",
+        "value": 51
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Recognize square numbers in reverse order.",
+      "The square roots decrease by 1."
+    ],
+    "solutionSteps": [
+      "11² = 121",
+      "10² = 100",
+      "9² = 81",
+      "8² = 64",
+      "7² = 49"
+    ],
+    "explanation": "The sequence contains descending square numbers."
+  },
+  {
+    "id": "NP153",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        3,
+        6,
+        18,
+        72,
+        360,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 2158
+      },
+      {
+        "id": "B",
+        "value": 2155
+      },
+      {
+        "id": "C",
+        "value": 2162
+      },
+      {
+        "id": "D",
+        "value": 2160
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Compare the multiplication factors.",
+      "The multiplier increases by 1 each step."
+    ],
+    "solutionSteps": [
+      "3 × 2 = 6",
+      "6 × 3 = 18",
+      "18 × 4 = 72",
+      "72 × 5 = 360",
+      "360 × 6 = 2160"
+    ],
+    "explanation": "Multiply by consecutive integers starting at 2."
+  },
+  {
+    "id": "NP154",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        14,
+        17,
+        23,
+        32,
+        44,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 57
+      },
+      {
+        "id": "B",
+        "value": 61
+      },
+      {
+        "id": "C",
+        "value": 54
+      },
+      {
+        "id": "D",
+        "value": 59
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Find the differences.",
+      "The added amounts are multiples of 3."
+    ],
+    "solutionSteps": [
+      "14 + 3 = 17",
+      "17 + 6 = 23",
+      "23 + 9 = 32",
+      "32 + 12 = 44",
+      "44 + 15 = 59"
+    ],
+    "explanation": "Add consecutive multiples of 3."
+  },
+  {
+    "id": "NP155",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        200,
+        180,
+        150,
+        110,
+        60,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 0
+      },
+      {
+        "id": "B",
+        "value": 2
+      },
+      {
+        "id": "C",
+        "value": -2
+      },
+      {
+        "id": "D",
+        "value": -5
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Look at how much is subtracted.",
+      "The subtracted amount increases by 10."
+    ],
+    "solutionSteps": [
+      "200 - 20 = 180",
+      "180 - 30 = 150",
+      "150 - 40 = 110",
+      "110 - 50 = 60",
+      "60 - 60 = 0"
+    ],
+    "explanation": "Subtract increasing multiples of 10."
+  },
+  {
+    "id": "NP156",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        2,
+        7,
+        22,
+        67,
+        202,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 609
+      },
+      {
+        "id": "B",
+        "value": 605
+      },
+      {
+        "id": "C",
+        "value": 607
+      },
+      {
+        "id": "D",
+        "value": 602
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Triple each term and compare.",
+      "The next term is one more than triple."
+    ],
+    "solutionSteps": [
+      "2 × 3 + 1 = 7",
+      "7 × 3 + 1 = 22",
+      "22 × 3 + 1 = 67",
+      "67 × 3 + 1 = 202",
+      "202 × 3 + 1 = 607"
+    ],
+    "explanation": "Each term is three times the previous term plus 1."
+  },
+  {
+    "id": "NP157",
+    "category": "number_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "sequence",
+      "values": [
+        4,
+        7,
+        13,
+        25,
+        49,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 95
+      },
+      {
+        "id": "B",
+        "value": 92
+      },
+      {
+        "id": "C",
+        "value": 97
+      },
+      {
+        "id": "D",
+        "value": 99
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Double each term.",
+      "Subtracting 1 gives the next term."
+    ],
+    "solutionSteps": [
+      "4 × 2 - 1 = 7",
+      "7 × 2 - 1 = 13",
+      "13 × 2 - 1 = 25",
+      "25 × 2 - 1 = 49",
+      "49 × 2 - 1 = 97"
+    ],
+    "explanation": "The rule is ×2 − 1."
+  },
+  {
+    "id": "NP158",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        13,
+        26,
+        24,
+        48,
+        46,
+        92,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 85
+      },
+      {
+        "id": "B",
+        "value": 88
+      },
+      {
+        "id": "C",
+        "value": 92
+      },
+      {
+        "id": "D",
+        "value": 90
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "The sequence uses two repeating operations.",
+      "Double a term, then subtract 2."
+    ],
+    "solutionSteps": [
+      "13 × 2 = 26",
+      "26 - 2 = 24",
+      "24 × 2 = 48",
+      "48 - 2 = 46",
+      "46 × 2 = 92",
+      "92 - 2 = 90"
+    ],
+    "explanation": "The sequence alternates between ×2 and −2."
+  },
+  {
+    "id": "NP159",
+    "category": "number_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "sequence",
+      "values": [
+        1,
+        5,
+        14,
+        30,
+        55,
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 93
+      },
+      {
+        "id": "B",
+        "value": 91
+      },
+      {
+        "id": "C",
+        "value": 86
+      },
+      {
+        "id": "D",
+        "value": 89
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Find the differences between terms.",
+      "The differences are consecutive square numbers."
+    ],
+    "solutionSteps": [
+      "5 - 1 = 4 = 2²",
+      "14 - 5 = 9 = 3²",
+      "30 - 14 = 16 = 4²",
+      "55 - 30 = 25 = 5²",
+      "The next difference is 6² = 36.",
+      "55 + 36 = 91"
+    ],
+    "explanation": "Add consecutive square numbers starting at 2²."
+  },
+  {
+    "id": "SP099",
+    "category": "shape_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "triangle",
+          "rotation": 0
+        },
+        {
+          "shape": "triangle",
+          "rotation": 45
+        },
+        {
+          "shape": "triangle",
+          "rotation": 90
+        },
+        {
+          "shape": "triangle",
+          "rotation": 135
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "rotation": 225
+      },
+      {
+        "id": "B",
+        "shape": "triangle",
+        "rotation": 180
+      },
+      {
+        "id": "C",
+        "shape": "triangle",
+        "rotation": 270
+      },
+      {
+        "id": "D",
+        "shape": "square",
+        "rotation": 180
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Track the angle of the triangle.",
+      "It turns 45 degrees clockwise each step."
+    ],
+    "solutionSteps": [
+      "The rotations are 0°, 45°, 90°, and 135°.",
+      "The angle increases by 45° each time.",
+      "135° + 45° = 180°."
+    ],
+    "explanation": "The triangle rotates clockwise by 45 degrees each step."
+  },
+  {
+    "id": "SP100",
+    "category": "shape_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "polygon",
+          "sides": 4
+        },
+        {
+          "shape": "polygon",
+          "sides": 6
+        },
+        {
+          "shape": "polygon",
+          "sides": 8
+        },
+        {
+          "shape": "polygon",
+          "sides": 10
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "polygon",
+        "sides": 14
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 12
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 13
+      },
+      {
+        "id": "D",
+        "shape": "polygon",
+        "sides": 11
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Count the sides of each polygon.",
+      "The number of sides increases by two."
+    ],
+    "solutionSteps": [
+      "The shapes have 4, 6, 8, and 10 sides.",
+      "Add 2 to the side count each time.",
+      "10 + 2 = 12 sides."
+    ],
+    "explanation": "The sequence increases by two sides each step."
+  },
+  {
+    "id": "SP101",
+    "category": "shape_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "circle",
+          "color": "yellow"
+        },
+        {
+          "shape": "circle",
+          "color": "purple"
+        },
+        {
+          "shape": "circle",
+          "color": "orange"
+        },
+        {
+          "shape": "circle",
+          "color": "yellow"
+        },
+        {
+          "shape": "circle",
+          "color": "purple"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "circle",
+        "color": "yellow"
+      },
+      {
+        "id": "B",
+        "shape": "circle",
+        "color": "orange"
+      },
+      {
+        "id": "C",
+        "shape": "circle",
+        "color": "purple"
+      },
+      {
+        "id": "D",
+        "shape": "circle",
+        "color": "red"
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Follow the color order.",
+      "The three colors repeat in a cycle."
+    ],
+    "solutionSteps": [
+      "The order is yellow, purple, orange.",
+      "The cycle starts again after orange.",
+      "The next color after purple is orange."
+    ],
+    "explanation": "The colors repeat yellow, purple, orange."
+  },
+  {
+    "id": "SP102",
+    "category": "shape_pattern",
+    "difficulty": 1,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "square"
+        },
+        {
+          "shape": "circle"
+        },
+        {
+          "shape": "square"
+        },
+        {
+          "shape": "circle"
+        },
+        {
+          "shape": "square"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "square"
+      },
+      {
+        "id": "B",
+        "shape": "circle"
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 5
+      },
+      {
+        "id": "D",
+        "shape": "triangle"
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Look at odd and even positions.",
+      "The two shapes alternate."
+    ],
+    "solutionSteps": [
+      "Odd positions contain squares.",
+      "Even positions contain circles.",
+      "Position 6 is even, so it contains a circle."
+    ],
+    "explanation": "The sequence alternates between square and circle."
+  },
+  {
+    "id": "SP103",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "square",
+          "dots": [
+            "top_left"
+          ]
+        },
+        {
+          "shape": "square",
+          "dots": [
+            "top_left",
+            "top_right"
+          ]
+        },
+        {
+          "shape": "square",
+          "dots": [
+            "top_left",
+            "top_right",
+            "bottom_right"
+          ]
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "square",
+        "dots": [
+          "top_left",
+          "top_right"
+        ]
+      },
+      {
+        "id": "B",
+        "shape": "square",
+        "dots": [
+          "top_left",
+          "bottom_left"
+        ]
+      },
+      {
+        "id": "C",
+        "shape": "square",
+        "dots": [
+          "top_left",
+          "top_right",
+          "bottom_right",
+          "bottom_left"
+        ]
+      },
+      {
+        "id": "D",
+        "shape": "square",
+        "dots": [
+          "top_right",
+          "bottom_right",
+          "bottom_left"
+        ]
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Watch how the marked corners grow.",
+      "A new corner is marked clockwise each time."
+    ],
+    "solutionSteps": [
+      "The first frame marks top-left.",
+      "The second adds top-right.",
+      "The third adds bottom-right.",
+      "The next adds bottom-left, completing all four corners."
+    ],
+    "explanation": "One dot is added clockwise at each corner."
+  },
+  {
+    "id": "SP104",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "triangle",
+          "rotation": 0
+        },
+        {
+          "shape": "triangle",
+          "rotation": 60
+        },
+        {
+          "shape": "triangle",
+          "rotation": 120
+        },
+        {
+          "shape": "triangle",
+          "rotation": 180
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "rotation": 180
+      },
+      {
+        "id": "B",
+        "shape": "triangle",
+        "rotation": 0
+      },
+      {
+        "id": "C",
+        "shape": "triangle",
+        "rotation": 240
+      },
+      {
+        "id": "D",
+        "shape": "triangle",
+        "rotation": 300
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Follow the direction of the triangle.",
+      "The triangle turns 60 degrees clockwise each time."
+    ],
+    "solutionSteps": [
+      "The rotations start at 0° and increase by 60°.",
+      "The next rotation is 240°."
+    ],
+    "explanation": "The triangle rotates clockwise by 60 degrees each step."
+  },
+  {
+    "id": "SP105",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "triangle",
+          "rotation": 30
+        },
+        {
+          "shape": "triangle",
+          "rotation": 90
+        },
+        {
+          "shape": "triangle",
+          "rotation": 150
+        },
+        {
+          "shape": "triangle",
+          "rotation": 210
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "rotation": 330
+      },
+      {
+        "id": "B",
+        "shape": "triangle",
+        "rotation": 270
+      },
+      {
+        "id": "C",
+        "shape": "triangle",
+        "rotation": 210
+      },
+      {
+        "id": "D",
+        "shape": "triangle",
+        "rotation": 30
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Follow the direction of the triangle.",
+      "The triangle turns 60 degrees clockwise each time."
+    ],
+    "solutionSteps": [
+      "The rotations start at 30° and increase by 60°.",
+      "The next rotation is 270°."
+    ],
+    "explanation": "The triangle rotates clockwise by 60 degrees each step."
+  },
+  {
+    "id": "SP106",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "triangle",
+          "rotation": 60
+        },
+        {
+          "shape": "triangle",
+          "rotation": 120
+        },
+        {
+          "shape": "triangle",
+          "rotation": 180
+        },
+        {
+          "shape": "triangle",
+          "rotation": 240
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "rotation": 300
+      },
+      {
+        "id": "B",
+        "shape": "triangle",
+        "rotation": 60
+      },
+      {
+        "id": "C",
+        "shape": "triangle",
+        "rotation": 240
+      },
+      {
+        "id": "D",
+        "shape": "triangle",
+        "rotation": 0
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Follow the direction of the triangle.",
+      "The triangle turns 60 degrees clockwise each time."
+    ],
+    "solutionSteps": [
+      "The rotations start at 60° and increase by 60°.",
+      "The next rotation is 300°."
+    ],
+    "explanation": "The triangle rotates clockwise by 60 degrees each step."
+  },
+  {
+    "id": "SP107",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "triangle",
+          "rotation": 90
+        },
+        {
+          "shape": "triangle",
+          "rotation": 150
+        },
+        {
+          "shape": "triangle",
+          "rotation": 210
+        },
+        {
+          "shape": "triangle",
+          "rotation": 270
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "rotation": 270
+      },
+      {
+        "id": "B",
+        "shape": "triangle",
+        "rotation": 330
+      },
+      {
+        "id": "C",
+        "shape": "triangle",
+        "rotation": 90
+      },
+      {
+        "id": "D",
+        "shape": "triangle",
+        "rotation": 30
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Follow the direction of the triangle.",
+      "The triangle turns 60 degrees clockwise each time."
+    ],
+    "solutionSteps": [
+      "The rotations start at 90° and increase by 60°.",
+      "The next rotation is 330°."
+    ],
+    "explanation": "The triangle rotates clockwise by 60 degrees each step."
+  },
+  {
+    "id": "SP108",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "triangle",
+          "rotation": 120
+        },
+        {
+          "shape": "triangle",
+          "rotation": 180
+        },
+        {
+          "shape": "triangle",
+          "rotation": 240
+        },
+        {
+          "shape": "triangle",
+          "rotation": 300
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "rotation": 60
+      },
+      {
+        "id": "B",
+        "shape": "triangle",
+        "rotation": 300
+      },
+      {
+        "id": "C",
+        "shape": "triangle",
+        "rotation": 120
+      },
+      {
+        "id": "D",
+        "shape": "triangle",
+        "rotation": 0
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Follow the direction of the triangle.",
+      "The triangle turns 60 degrees clockwise each time."
+    ],
+    "solutionSteps": [
+      "The rotations start at 120° and increase by 60°.",
+      "The next rotation is 0°."
+    ],
+    "explanation": "The triangle rotates clockwise by 60 degrees each step."
+  },
+  {
+    "id": "SP109",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "triangle",
+          "rotation": 180
+        },
+        {
+          "shape": "triangle",
+          "rotation": 240
+        },
+        {
+          "shape": "triangle",
+          "rotation": 300
+        },
+        {
+          "shape": "triangle",
+          "rotation": 0
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "rotation": 180
+      },
+      {
+        "id": "B",
+        "shape": "triangle",
+        "rotation": 120
+      },
+      {
+        "id": "C",
+        "shape": "triangle",
+        "rotation": 60
+      },
+      {
+        "id": "D",
+        "shape": "triangle",
+        "rotation": 0
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Follow the direction of the triangle.",
+      "The triangle turns 60 degrees clockwise each time."
+    ],
+    "solutionSteps": [
+      "The rotations start at 180° and increase by 60°.",
+      "The next rotation is 60°."
+    ],
+    "explanation": "The triangle rotates clockwise by 60 degrees each step."
+  },
+  {
+    "id": "SP110",
+    "category": "shape_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "polygon",
+          "sides": 3
+        },
+        {
+          "shape": "polygon",
+          "sides": 4
+        },
+        {
+          "shape": "polygon",
+          "sides": 5
+        },
+        {
+          "shape": "polygon",
+          "sides": 6
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "polygon",
+        "sides": 9
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 6
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 7
+      },
+      {
+        "id": "D",
+        "shape": "polygon",
+        "sides": 8
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Count the sides in each polygon.",
+      "The side count increases by a fixed amount."
+    ],
+    "solutionSteps": [
+      "The side counts are 3, 4, 5, and 6.",
+      "Add 1 to get 7 sides."
+    ],
+    "explanation": "The number of sides increases by 1 each step."
+  },
+  {
+    "id": "SP111",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "polygon",
+          "sides": 5
+        },
+        {
+          "shape": "polygon",
+          "sides": 7
+        },
+        {
+          "shape": "polygon",
+          "sides": 9
+        },
+        {
+          "shape": "polygon",
+          "sides": 11
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "polygon",
+        "sides": 12
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 13
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 14
+      },
+      {
+        "id": "D",
+        "shape": "polygon",
+        "sides": 15
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Count the sides in each polygon.",
+      "The side count increases by a fixed amount."
+    ],
+    "solutionSteps": [
+      "The side counts are 5, 7, 9, and 11.",
+      "Add 2 to get 13 sides."
+    ],
+    "explanation": "The number of sides increases by 2 each step."
+  },
+  {
+    "id": "SP112",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "polygon",
+          "sides": 4
+        },
+        {
+          "shape": "polygon",
+          "sides": 7
+        },
+        {
+          "shape": "polygon",
+          "sides": 10
+        },
+        {
+          "shape": "polygon",
+          "sides": 13
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "polygon",
+        "sides": 15
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 17
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 18
+      },
+      {
+        "id": "D",
+        "shape": "polygon",
+        "sides": 16
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Count the sides in each polygon.",
+      "The side count increases by a fixed amount."
+    ],
+    "solutionSteps": [
+      "The side counts are 4, 7, 10, and 13.",
+      "Add 3 to get 16 sides."
+    ],
+    "explanation": "The number of sides increases by 3 each step."
+  },
+  {
+    "id": "SP113",
+    "category": "shape_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "polygon",
+          "sides": 6
+        },
+        {
+          "shape": "polygon",
+          "sides": 7
+        },
+        {
+          "shape": "polygon",
+          "sides": 8
+        },
+        {
+          "shape": "polygon",
+          "sides": 9
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "polygon",
+        "sides": 10
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 12
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 9
+      },
+      {
+        "id": "D",
+        "shape": "polygon",
+        "sides": 11
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Count the sides in each polygon.",
+      "The side count increases by a fixed amount."
+    ],
+    "solutionSteps": [
+      "The side counts are 6, 7, 8, and 9.",
+      "Add 1 to get 10 sides."
+    ],
+    "explanation": "The number of sides increases by 1 each step."
+  },
+  {
+    "id": "SP114",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "polygon",
+          "sides": 3
+        },
+        {
+          "shape": "polygon",
+          "sides": 5
+        },
+        {
+          "shape": "polygon",
+          "sides": 7
+        },
+        {
+          "shape": "polygon",
+          "sides": 9
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "polygon",
+        "sides": 10
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 11
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 12
+      },
+      {
+        "id": "D",
+        "shape": "polygon",
+        "sides": 13
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Count the sides in each polygon.",
+      "The side count increases by a fixed amount."
+    ],
+    "solutionSteps": [
+      "The side counts are 3, 5, 7, and 9.",
+      "Add 2 to get 11 sides."
+    ],
+    "explanation": "The number of sides increases by 2 each step."
+  },
+  {
+    "id": "SP115",
+    "category": "shape_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "polygon",
+          "sides": 5
+        },
+        {
+          "shape": "polygon",
+          "sides": 6
+        },
+        {
+          "shape": "polygon",
+          "sides": 7
+        },
+        {
+          "shape": "polygon",
+          "sides": 8
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "polygon",
+        "sides": 11
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 9
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 8
+      },
+      {
+        "id": "D",
+        "shape": "polygon",
+        "sides": 10
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Count the sides in each polygon.",
+      "The side count increases by a fixed amount."
+    ],
+    "solutionSteps": [
+      "The side counts are 5, 6, 7, and 8.",
+      "Add 1 to get 9 sides."
+    ],
+    "explanation": "The number of sides increases by 1 each step."
+  },
+  {
+    "id": "SP116",
+    "category": "shape_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "triangle",
+          "color": "red"
+        },
+        {
+          "shape": "square",
+          "color": "blue"
+        },
+        {
+          "shape": "triangle",
+          "color": "red"
+        },
+        {
+          "shape": "square",
+          "color": "blue"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "circle",
+        "color": "red"
+      },
+      {
+        "id": "B",
+        "shape": "triangle",
+        "color": "blue"
+      },
+      {
+        "id": "C",
+        "shape": "triangle",
+        "color": "red"
+      },
+      {
+        "id": "D",
+        "shape": "square",
+        "color": "red"
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Observe both the shape and its color.",
+      "The same two colored shapes alternate."
+    ],
+    "solutionSteps": [
+      "The sequence alternates red triangle, blue square.",
+      "The next item repeats the red triangle."
+    ],
+    "explanation": "The two-shape pattern repeats."
+  },
+  {
+    "id": "SP117",
+    "category": "shape_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "circle",
+          "color": "red"
+        },
+        {
+          "shape": "circle",
+          "color": "blue"
+        },
+        {
+          "shape": "circle",
+          "color": "green"
+        },
+        {
+          "shape": "circle",
+          "color": "yellow"
+        },
+        {
+          "shape": "circle",
+          "color": "red"
+        },
+        {
+          "shape": "circle",
+          "color": "blue"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "circle",
+        "color": "green"
+      },
+      {
+        "id": "B",
+        "shape": "circle",
+        "color": "yellow"
+      },
+      {
+        "id": "C",
+        "shape": "circle",
+        "color": "red"
+      },
+      {
+        "id": "D",
+        "shape": "circle",
+        "color": "purple"
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Follow the color cycle.",
+      "The four colors repeat in the same order."
+    ],
+    "solutionSteps": [
+      "The cycle is red, blue, green, yellow.",
+      "After red and blue, green comes next."
+    ],
+    "explanation": "The colors repeat in a four-color cycle."
+  },
+  {
+    "id": "SP118",
+    "category": "shape_pattern",
+    "difficulty": 1,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "square",
+          "rotation": 0
+        },
+        {
+          "shape": "square",
+          "rotation": 180
+        },
+        {
+          "shape": "square",
+          "rotation": 0
+        },
+        {
+          "shape": "square",
+          "rotation": 180
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "square",
+        "rotation": 90
+      },
+      {
+        "id": "B",
+        "shape": "square",
+        "rotation": 180
+      },
+      {
+        "id": "C",
+        "shape": "circle",
+        "rotation": 0
+      },
+      {
+        "id": "D",
+        "shape": "square",
+        "rotation": 0
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "The square switches between two orientations.",
+      "The rotation alternates between 0 and 180 degrees."
+    ],
+    "solutionSteps": [
+      "The sequence is 0°, 180°, 0°, 180°.",
+      "The next rotation is 0°."
+    ],
+    "explanation": "The square alternates between two opposite orientations."
+  },
+  {
+    "id": "SP119",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "circle",
+          "dots": [
+            "top_left"
+          ]
+        },
+        {
+          "shape": "circle",
+          "dots": [
+            "top_right"
+          ]
+        },
+        {
+          "shape": "circle",
+          "dots": [
+            "bottom_right"
+          ]
+        },
+        {
+          "shape": "circle",
+          "dots": [
+            "bottom_left"
+          ]
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "circle",
+        "dots": [
+          "bottom_right"
+        ]
+      },
+      {
+        "id": "B",
+        "shape": "circle",
+        "dots": [
+          "top_right"
+        ]
+      },
+      {
+        "id": "C",
+        "shape": "circle",
+        "dots": [
+          "bottom_left"
+        ]
+      },
+      {
+        "id": "D",
+        "shape": "circle",
+        "dots": [
+          "top_left"
+        ]
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Follow the dot around the four positions.",
+      "It moves clockwise one position each time."
+    ],
+    "solutionSteps": [
+      "The dot moves top-left, top-right, bottom-right, bottom-left.",
+      "The next position returns to top-left."
+    ],
+    "explanation": "The dot moves clockwise and repeats after four steps."
+  },
+  {
+    "id": "SP120",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "polygon",
+          "sides": 3,
+          "color": "red"
+        },
+        {
+          "shape": "polygon",
+          "sides": 4,
+          "color": "blue"
+        },
+        {
+          "shape": "polygon",
+          "sides": 5,
+          "color": "red"
+        },
+        {
+          "shape": "polygon",
+          "sides": 6,
+          "color": "blue"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "polygon",
+        "sides": 7,
+        "color": "blue"
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 6,
+        "color": "red"
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 7,
+        "color": "red"
+      },
+      {
+        "id": "D",
+        "shape": "polygon",
+        "sides": 8,
+        "color": "red"
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "There are two changing properties.",
+      "The side count rises while the color alternates."
+    ],
+    "solutionSteps": [
+      "Side counts increase from 3 to 6, then to 7.",
+      "Colors alternate red and blue.",
+      "The next item is a 7-sided red polygon."
+    ],
+    "explanation": "The side count increases by one and the colors alternate."
+  },
+  {
+    "id": "SP121",
+    "category": "shape_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "circle",
+          "color": "cyan"
+        },
+        {
+          "shape": "square",
+          "color": "cyan"
+        },
+        {
+          "shape": "triangle",
+          "color": "cyan"
+        },
+        {
+          "shape": "circle",
+          "color": "cyan"
+        },
+        {
+          "shape": "square",
+          "color": "cyan"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "color": "cyan"
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 5,
+        "color": "cyan"
+      },
+      {
+        "id": "C",
+        "shape": "circle",
+        "color": "cyan"
+      },
+      {
+        "id": "D",
+        "shape": "square",
+        "color": "cyan"
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Follow the shape order, not the color.",
+      "Three shapes repeat in the same order."
+    ],
+    "solutionSteps": [
+      "The cycle is circle, square, triangle.",
+      "After circle and square, triangle comes next."
+    ],
+    "explanation": "The shapes repeat in a three-item cycle."
+  },
+  {
+    "id": "SP122",
+    "category": "shape_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "circle",
+          "color": "red"
+        },
+        {
+          "shape": "square",
+          "color": "blue"
+        },
+        {
+          "shape": "circle",
+          "color": "green"
+        },
+        {
+          "shape": "square",
+          "color": "red"
+        },
+        {
+          "shape": "circle",
+          "color": "blue"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "color": "green"
+      },
+      {
+        "id": "B",
+        "shape": "circle",
+        "color": "green"
+      },
+      {
+        "id": "C",
+        "shape": "square",
+        "color": "green"
+      },
+      {
+        "id": "D",
+        "shape": "square",
+        "color": "blue"
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Track the shape and color separately.",
+      "Shapes alternate; colors cycle red, blue, green."
+    ],
+    "solutionSteps": [
+      "The shapes alternate circle, square.",
+      "The colors repeat red, blue, green.",
+      "The next item is a square and the next color is green."
+    ],
+    "explanation": "Two patterns run together: alternating shapes and repeating colors."
+  },
+  {
+    "id": "SP123",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "polygon",
+          "sides": 3
+        },
+        {
+          "shape": "polygon",
+          "sides": 6
+        },
+        {
+          "shape": "polygon",
+          "sides": 9
+        },
+        {
+          "shape": "polygon",
+          "sides": 12
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "polygon",
+        "sides": 18
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 16
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 14
+      },
+      {
+        "id": "D",
+        "shape": "polygon",
+        "sides": 15
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Compare the side counts.",
+      "The number of sides increases by three."
+    ],
+    "solutionSteps": [
+      "The counts are 3, 6, 9, and 12.",
+      "12 + 3 = 15 sides."
+    ],
+    "explanation": "Add three sides at each step."
+  },
+  {
+    "id": "SP124",
+    "category": "shape_pattern",
+    "difficulty": 1,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "triangle",
+          "color": "blue"
+        },
+        {
+          "shape": "triangle",
+          "color": "green"
+        },
+        {
+          "shape": "triangle",
+          "color": "blue"
+        },
+        {
+          "shape": "triangle",
+          "color": "green"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "color": "green"
+      },
+      {
+        "id": "B",
+        "shape": "square",
+        "color": "blue"
+      },
+      {
+        "id": "C",
+        "shape": "triangle",
+        "color": "blue"
+      },
+      {
+        "id": "D",
+        "shape": "triangle",
+        "color": "red"
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Notice the repeating colors.",
+      "Blue and green alternate."
+    ],
+    "solutionSteps": [
+      "The colors are blue, green, blue, green.",
+      "The next color is blue."
+    ],
+    "explanation": "The triangle colors alternate blue and green."
+  },
+  {
+    "id": "SP125",
+    "category": "shape_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "square",
+          "dots": [
+            "top_left"
+          ]
+        },
+        {
+          "shape": "square",
+          "dots": [
+            "top_left",
+            "top_right"
+          ]
+        },
+        {
+          "shape": "square",
+          "dots": [
+            "top_left",
+            "top_right",
+            "bottom_right"
+          ]
+        },
+        {
+          "shape": "square",
+          "dots": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ]
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "square",
+        "dots": [
+          "bottom_left"
+        ]
+      },
+      {
+        "id": "B",
+        "shape": "square",
+        "dots": [
+          "top_left"
+        ]
+      },
+      {
+        "id": "C",
+        "shape": "square",
+        "dots": []
+      },
+      {
+        "id": "D",
+        "shape": "circle",
+        "dots": []
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Look at what happens after all four corners are marked.",
+      "The pattern starts again with no marked corners."
+    ],
+    "solutionSteps": [
+      "One corner is added at each step.",
+      "After all four corners are marked, the next frame resets.",
+      "The next square has no marked dots."
+    ],
+    "explanation": "The four-corner marking cycle resets after all corners are filled."
+  },
+  {
+    "id": "SP126",
+    "category": "shape_pattern",
+    "difficulty": 4,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "triangle",
+          "rotation": 0,
+          "color": "red"
+        },
+        {
+          "shape": "triangle",
+          "rotation": 90,
+          "color": "blue"
+        },
+        {
+          "shape": "triangle",
+          "rotation": 180,
+          "color": "red"
+        },
+        {
+          "shape": "triangle",
+          "rotation": 270,
+          "color": "blue"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "triangle",
+        "rotation": 0,
+        "color": "blue"
+      },
+      {
+        "id": "B",
+        "shape": "square",
+        "rotation": 0,
+        "color": "red"
+      },
+      {
+        "id": "C",
+        "shape": "triangle",
+        "rotation": 0,
+        "color": "red"
+      },
+      {
+        "id": "D",
+        "shape": "triangle",
+        "rotation": 90,
+        "color": "red"
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Track rotation and color separately.",
+      "Rotation advances by 90 degrees; colors alternate."
+    ],
+    "solutionSteps": [
+      "The rotation sequence is 0°, 90°, 180°, 270°, then 0°.",
+      "The colors alternate red and blue.",
+      "The next item is a red triangle at 0°."
+    ],
+    "explanation": "The rotation completes a full turn while the colors alternate."
+  },
+  {
+    "id": "SP127",
+    "category": "shape_pattern",
+    "difficulty": 2,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "polygon",
+          "sides": 8,
+          "color": "purple"
+        },
+        {
+          "shape": "polygon",
+          "sides": 7,
+          "color": "purple"
+        },
+        {
+          "shape": "polygon",
+          "sides": 6,
+          "color": "purple"
+        },
+        {
+          "shape": "polygon",
+          "sides": 5,
+          "color": "purple"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "polygon",
+        "sides": 4,
+        "color": "purple"
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 6,
+        "color": "purple"
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 3,
+        "color": "purple"
+      },
+      {
+        "id": "D",
+        "shape": "polygon",
+        "sides": 5,
+        "color": "purple"
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Count the sides in descending order.",
+      "One side is removed at each step."
+    ],
+    "solutionSteps": [
+      "The side counts are 8, 7, 6, and 5.",
+      "The next polygon has 4 sides."
+    ],
+    "explanation": "The number of sides decreases by one each step."
+  },
+  {
+    "id": "SP128",
+    "category": "shape_pattern",
+    "difficulty": 3,
+    "question": {
+      "type": "shape_sequence",
+      "values": [
+        {
+          "shape": "circle",
+          "color": "orange"
+        },
+        {
+          "shape": "square",
+          "color": "orange"
+        },
+        {
+          "shape": "triangle",
+          "color": "orange"
+        },
+        {
+          "shape": "polygon",
+          "sides": 5,
+          "color": "orange"
+        },
+        null
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "shape": "circle",
+        "color": "orange"
+      },
+      {
+        "id": "B",
+        "shape": "polygon",
+        "sides": 7,
+        "color": "orange"
+      },
+      {
+        "id": "C",
+        "shape": "polygon",
+        "sides": 6,
+        "color": "orange"
+      },
+      {
+        "id": "D",
+        "shape": "square",
+        "color": "orange"
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "The number of polygon sides is increasing.",
+      "After the 5-sided polygon comes a 6-sided polygon."
+    ],
+    "solutionSteps": [
+      "The sequence reaches the 5-sided polygon.",
+      "The next polygon has 6 sides."
+    ],
+    "explanation": "The polygon side count continues to six."
+  },
+  {
+    "id": "MR099",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          4,
+          8,
+          12
+        ],
+        [
+          5,
+          10,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 14
+      },
+      {
+        "id": "B",
+        "value": 18
+      },
+      {
+        "id": "C",
+        "value": 15
+      },
+      {
+        "id": "D",
+        "value": 16
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Compare the three numbers in each row.",
+      "The second and third entries are 2 and 3 times the first."
+    ],
+    "solutionSteps": [
+      "Row 1: 3, 6, 9.",
+      "Row 2: 4, 8, 12.",
+      "Row 3: 5, 10, 15."
+    ],
+    "explanation": "Each row contains n, 2n, and 3n."
+  },
+  {
+    "id": "MR100",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          5,
+          7
+        ],
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          4,
+          7,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 13
+      },
+      {
+        "id": "B",
+        "value": 12
+      },
+      {
+        "id": "C",
+        "value": 10
+      },
+      {
+        "id": "D",
+        "value": 11
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Look at the relationship between the first two values.",
+      "Add the first two numbers to get the third."
+    ],
+    "solutionSteps": [
+      "2 + 5 = 7.",
+      "3 + 6 = 9.",
+      "4 + 7 = 11."
+    ],
+    "explanation": "The third number is the sum of the first two."
+  },
+  {
+    "id": "MR101",
+    "category": "matrix_reasoning",
+    "difficulty": 2,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          4,
+          8
+        ],
+        [
+          3,
+          6,
+          12
+        ],
+        [
+          5,
+          10,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 20
+      },
+      {
+        "id": "B",
+        "value": 15
+      },
+      {
+        "id": "C",
+        "value": 25
+      },
+      {
+        "id": "D",
+        "value": 18
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Compare each value across a row.",
+      "Each value is double the one before it."
+    ],
+    "solutionSteps": [
+      "2 × 2 = 4 and 4 × 2 = 8.",
+      "3 × 2 = 6 and 6 × 2 = 12.",
+      "10 × 2 = 20."
+    ],
+    "explanation": "Each row doubles from left to right."
+  },
+  {
+    "id": "MR102",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          1,
+          4,
+          7
+        ],
+        [
+          2,
+          5,
+          8
+        ],
+        [
+          3,
+          6,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 8
+      },
+      {
+        "id": "B",
+        "value": 10
+      },
+      {
+        "id": "C",
+        "value": 9
+      },
+      {
+        "id": "D",
+        "value": 12
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Compare each column from top to bottom.",
+      "Each column increases by one down the rows."
+    ],
+    "solutionSteps": [
+      "The first column is 1, 2, 3.",
+      "The second column is 4, 5, 6.",
+      "The third column is 7, 8, 9."
+    ],
+    "explanation": "Each column increases by one from top to bottom."
+  },
+  {
+    "id": "MR103",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          9
+        ],
+        [
+          6,
+          7,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 11
+      },
+      {
+        "id": "B",
+        "value": 12
+      },
+      {
+        "id": "C",
+        "value": 14
+      },
+      {
+        "id": "D",
+        "value": 13
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Check the relationship within each row.",
+      "The first two values add to the third."
+    ],
+    "solutionSteps": [
+      "2 + 3 = 5.",
+      "4 + 5 = 9.",
+      "6 + 7 = 13."
+    ],
+    "explanation": "The third entry is the sum of the first two."
+  },
+  {
+    "id": "MR104",
+    "category": "matrix_reasoning",
+    "difficulty": 2,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          4,
+          8
+        ],
+        [
+          3,
+          6,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 10
+      },
+      {
+        "id": "B",
+        "value": 12
+      },
+      {
+        "id": "C",
+        "value": 15
+      },
+      {
+        "id": "D",
+        "value": 9
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Look at how each row changes.",
+      "The second value is double the first, and the third is double the second."
+    ],
+    "solutionSteps": [
+      "1, 2, 4 follows doubling.",
+      "2, 4, 8 follows doubling.",
+      "3, 6, 12 follows doubling."
+    ],
+    "explanation": "Each row doubles twice."
+  },
+  {
+    "id": "MR105",
+    "category": "matrix_reasoning",
+    "difficulty": 2,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          5,
+          10,
+          15
+        ],
+        [
+          6,
+          12,
+          18
+        ],
+        [
+          7,
+          14,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 22
+      },
+      {
+        "id": "B",
+        "value": 21
+      },
+      {
+        "id": "C",
+        "value": 24
+      },
+      {
+        "id": "D",
+        "value": 20
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Compare the values within a row.",
+      "The second is twice the first; the third is three times the first."
+    ],
+    "solutionSteps": [
+      "5 × 2 = 10 and 5 × 3 = 15.",
+      "6 × 2 = 12 and 6 × 3 = 18.",
+      "7 × 3 = 21."
+    ],
+    "explanation": "Each row contains n, 2n, and 3n."
+  },
+  {
+    "id": "MR106",
+    "category": "matrix_reasoning",
+    "difficulty": 3,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          7,
+          9
+        ],
+        [
+          4,
+          9,
+          13
+        ],
+        [
+          6,
+          11,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 16
+      },
+      {
+        "id": "B",
+        "value": 17
+      },
+      {
+        "id": "C",
+        "value": 15
+      },
+      {
+        "id": "D",
+        "value": 18
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Compare the first and second values.",
+      "Add 2 to get the second value, then add the first value to get the third."
+    ],
+    "solutionSteps": [
+      "2 + 5 = 7; 2 + 7 = 9.",
+      "4 + 5 = 9; 4 + 9 = 13.",
+      "6 + 5 = 11; 6 + 11 = 17."
+    ],
+    "explanation": "The middle is first + 5; the last is first + middle."
+  },
+  {
+    "id": "MR107",
+    "category": "matrix_reasoning",
+    "difficulty": 3,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          10,
+          8,
+          6
+        ],
+        [
+          15,
+          12,
+          9
+        ],
+        [
+          20,
+          16,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 12
+      },
+      {
+        "id": "B",
+        "value": 10
+      },
+      {
+        "id": "C",
+        "value": 11
+      },
+      {
+        "id": "D",
+        "value": 14
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Look at the subtraction pattern across rows.",
+      "The middle is 80% of the first and the last is 60%."
+    ],
+    "solutionSteps": [
+      "10, 8, 6 decreases by 2.",
+      "15, 12, 9 decreases by 3.",
+      "20, 16, 12 decreases by 4."
+    ],
+    "explanation": "Each row decreases by the same amount across its entries."
+  },
+  {
+    "id": "MR108",
+    "category": "matrix_reasoning",
+    "difficulty": 3,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          9
+        ],
+        [
+          3,
+          4,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 16
+      },
+      {
+        "id": "B",
+        "value": 14
+      },
+      {
+        "id": "C",
+        "value": 18
+      },
+      {
+        "id": "D",
+        "value": 15
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Compare the middle and final values.",
+      "The final value is the square of the middle value."
+    ],
+    "solutionSteps": [
+      "2² = 4.",
+      "3² = 9.",
+      "4² = 16."
+    ],
+    "explanation": "The last column contains the square of the middle value."
+  },
+  {
+    "id": "MR109",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          4,
+          8,
+          12
+        ],
+        [
+          6,
+          12,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 20
+      },
+      {
+        "id": "B",
+        "value": 24
+      },
+      {
+        "id": "C",
+        "value": 16
+      },
+      {
+        "id": "D",
+        "value": 18
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Compare each row's entries.",
+      "The third value is the sum of the first two."
+    ],
+    "solutionSteps": [
+      "2 + 4 = 6.",
+      "4 + 8 = 12.",
+      "6 + 12 = 18."
+    ],
+    "explanation": "The third entry equals the sum of the first two."
+  },
+  {
+    "id": "MR110",
+    "category": "matrix_reasoning",
+    "difficulty": 3,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          3,
+          9,
+          27
+        ],
+        [
+          4,
+          12,
+          36
+        ],
+        [
+          5,
+          15,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 40
+      },
+      {
+        "id": "B",
+        "value": 50
+      },
+      {
+        "id": "C",
+        "value": 45
+      },
+      {
+        "id": "D",
+        "value": 60
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Look at multiplication within each row.",
+      "Multiply the first value by 3, then by 9."
+    ],
+    "solutionSteps": [
+      "3 × 3 = 9; 3 × 9 = 27.",
+      "4 × 3 = 12; 4 × 9 = 36.",
+      "5 × 9 = 45."
+    ],
+    "explanation": "The second value is 3n and the third is 9n."
+  },
+  {
+    "id": "MR111",
+    "category": "matrix_reasoning",
+    "difficulty": 2,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          5,
+          8
+        ],
+        [
+          4,
+          7,
+          10
+        ],
+        [
+          6,
+          9,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 15
+      },
+      {
+        "id": "B",
+        "value": 11
+      },
+      {
+        "id": "C",
+        "value": 13
+      },
+      {
+        "id": "D",
+        "value": 12
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Compare the columns vertically.",
+      "Each column increases by 2 down the rows."
+    ],
+    "solutionSteps": [
+      "The first column is 2, 4, 6.",
+      "The second is 5, 7, 9.",
+      "The third is 8, 10, 12."
+    ],
+    "explanation": "Each column increases by 2 from top to bottom."
+  },
+  {
+    "id": "MR112",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          1,
+          4,
+          5
+        ],
+        [
+          2,
+          5,
+          7
+        ],
+        [
+          3,
+          6,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 11
+      },
+      {
+        "id": "B",
+        "value": 10
+      },
+      {
+        "id": "C",
+        "value": 8
+      },
+      {
+        "id": "D",
+        "value": 9
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Look at the row totals.",
+      "The third value is the sum of the first two."
+    ],
+    "solutionSteps": [
+      "1 + 4 = 5.",
+      "2 + 5 = 7.",
+      "3 + 6 = 9."
+    ],
+    "explanation": "Add the first two numbers in each row."
+  },
+  {
+    "id": "MR113",
+    "category": "matrix_reasoning",
+    "difficulty": 2,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          4,
+          8,
+          12
+        ],
+        [
+          5,
+          10,
+          15
+        ],
+        [
+          6,
+          12,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 20
+      },
+      {
+        "id": "B",
+        "value": 16
+      },
+      {
+        "id": "C",
+        "value": 18
+      },
+      {
+        "id": "D",
+        "value": 24
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Compare the numbers in each row.",
+      "The values are n, 2n, and 3n."
+    ],
+    "solutionSteps": [
+      "4, 8, 12 are 1×, 2×, 3×4.",
+      "5, 10, 15 are 1×, 2×, 3×5.",
+      "6 × 3 = 18."
+    ],
+    "explanation": "Each row is formed by multiplying its first value by 1, 2, and 3."
+  },
+  {
+    "id": "MR114",
+    "category": "matrix_reasoning",
+    "difficulty": 3,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          6,
+          8
+        ],
+        [
+          3,
+          9,
+          12
+        ],
+        [
+          4,
+          12,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 18
+      },
+      {
+        "id": "B",
+        "value": 14
+      },
+      {
+        "id": "C",
+        "value": 16
+      },
+      {
+        "id": "D",
+        "value": 15
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Compare the first and second entries.",
+      "The middle is triple the first; the last is their sum."
+    ],
+    "solutionSteps": [
+      "2 × 3 = 6; 2 + 6 = 8.",
+      "3 × 3 = 9; 3 + 9 = 12.",
+      "4 × 3 = 12; 4 + 12 = 16."
+    ],
+    "explanation": "The middle is 3n and the last is 4n."
+  },
+  {
+    "id": "MR115",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          3,
+          4,
+          7
+        ],
+        [
+          5,
+          6,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 12
+      },
+      {
+        "id": "B",
+        "value": 10
+      },
+      {
+        "id": "C",
+        "value": 13
+      },
+      {
+        "id": "D",
+        "value": 11
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Check the row operation.",
+      "The third number is the sum of the first two."
+    ],
+    "solutionSteps": [
+      "1 + 2 = 3.",
+      "3 + 4 = 7.",
+      "5 + 6 = 11."
+    ],
+    "explanation": "The last value is the sum of the first two."
+  },
+  {
+    "id": "MR116",
+    "category": "matrix_reasoning",
+    "difficulty": 2,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          3,
+          6
+        ],
+        [
+          3,
+          4,
+          12
+        ],
+        [
+          4,
+          5,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 16
+      },
+      {
+        "id": "B",
+        "value": 20
+      },
+      {
+        "id": "C",
+        "value": 24
+      },
+      {
+        "id": "D",
+        "value": 18
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Compare the first two values with the third.",
+      "The third value is the product of the first two."
+    ],
+    "solutionSteps": [
+      "2 × 3 = 6.",
+      "3 × 4 = 12.",
+      "4 × 5 = 20."
+    ],
+    "explanation": "Multiply the first two numbers in each row."
+  },
+  {
+    "id": "MR117",
+    "category": "matrix_reasoning",
+    "difficulty": 3,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          9,
+          3,
+          6
+        ],
+        [
+          12,
+          4,
+          8
+        ],
+        [
+          15,
+          5,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 12
+      },
+      {
+        "id": "B",
+        "value": 9
+      },
+      {
+        "id": "C",
+        "value": 10
+      },
+      {
+        "id": "D",
+        "value": 11
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Look for division in each row.",
+      "The middle is the first divided by 3; the last is twice the middle."
+    ],
+    "solutionSteps": [
+      "9 ÷ 3 = 3; 3 × 2 = 6.",
+      "12 ÷ 3 = 4; 4 × 2 = 8.",
+      "15 ÷ 3 = 5; 5 × 2 = 10."
+    ],
+    "explanation": "Each row follows n, n/3, and 2n/3."
+  },
+  {
+    "id": "MR118",
+    "category": "matrix_reasoning",
+    "difficulty": 4,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          4,
+          7
+        ],
+        [
+          3,
+          6,
+          10
+        ],
+        [
+          4,
+          8,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 13
+      },
+      {
+        "id": "B",
+        "value": 12
+      },
+      {
+        "id": "C",
+        "value": 16
+      },
+      {
+        "id": "D",
+        "value": 14
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Compare each row's gaps.",
+      "The middle doubles the first; the last is middle plus the row number."
+    ],
+    "solutionSteps": [
+      "2 × 2 = 4; 4 + 3 = 7.",
+      "3 × 2 = 6; 6 + 4 = 10.",
+      "4 × 2 = 8; 8 + 5 = 13."
+    ],
+    "explanation": "The third value is twice the first plus an increasing offset 3, 4, 5."
+  },
+  {
+    "id": "MR119",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          1,
+          5,
+          9
+        ],
+        [
+          2,
+          6,
+          10
+        ],
+        [
+          3,
+          7,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 11
+      },
+      {
+        "id": "B",
+        "value": 12
+      },
+      {
+        "id": "C",
+        "value": 10
+      },
+      {
+        "id": "D",
+        "value": 13
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Read down each column.",
+      "Each column increases by one down the rows."
+    ],
+    "solutionSteps": [
+      "Column 1: 1, 2, 3.",
+      "Column 2: 5, 6, 7.",
+      "Column 3: 9, 10, 11."
+    ],
+    "explanation": "Each column increases by one."
+  },
+  {
+    "id": "MR120",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          8,
+          10
+        ],
+        [
+          3,
+          9,
+          12
+        ],
+        [
+          4,
+          10,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 14
+      },
+      {
+        "id": "B",
+        "value": 16
+      },
+      {
+        "id": "C",
+        "value": 13
+      },
+      {
+        "id": "D",
+        "value": 15
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Check the relationship between the first two numbers.",
+      "The third number is their sum."
+    ],
+    "solutionSteps": [
+      "2 + 8 = 10.",
+      "3 + 9 = 12.",
+      "4 + 10 = 14."
+    ],
+    "explanation": "The third number is the sum of the first two."
+  },
+  {
+    "id": "MR121",
+    "category": "matrix_reasoning",
+    "difficulty": 3,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          1,
+          3,
+          9
+        ],
+        [
+          2,
+          4,
+          16
+        ],
+        [
+          3,
+          5,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 20
+      },
+      {
+        "id": "B",
+        "value": 24
+      },
+      {
+        "id": "C",
+        "value": 30
+      },
+      {
+        "id": "D",
+        "value": 25
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Look at the first and second values.",
+      "The last value is the square of the second value."
+    ],
+    "solutionSteps": [
+      "3² = 9.",
+      "4² = 16.",
+      "5² = 25."
+    ],
+    "explanation": "The last column contains the square of the middle value."
+  },
+  {
+    "id": "MR122",
+    "category": "matrix_reasoning",
+    "difficulty": 2,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          5,
+          10
+        ],
+        [
+          3,
+          6,
+          18
+        ],
+        [
+          4,
+          7,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 26
+      },
+      {
+        "id": "B",
+        "value": 24
+      },
+      {
+        "id": "C",
+        "value": 28
+      },
+      {
+        "id": "D",
+        "value": 30
+      }
+    ],
+    "answerId": "C",
+    "hints": [
+      "Compare the first two values with the third.",
+      "Multiply the first and second values."
+    ],
+    "solutionSteps": [
+      "2 × 5 = 10.",
+      "3 × 6 = 18.",
+      "4 × 7 = 28."
+    ],
+    "explanation": "The third value is the product of the first two."
+  },
+  {
+    "id": "MR123",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          5,
+          10,
+          15
+        ],
+        [
+          7,
+          14,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 20
+      },
+      {
+        "id": "B",
+        "value": 18
+      },
+      {
+        "id": "C",
+        "value": 22
+      },
+      {
+        "id": "D",
+        "value": 21
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Look at the multiples in each row.",
+      "The middle is double the first; the last is triple."
+    ],
+    "solutionSteps": [
+      "3 × 2 = 6; 3 × 3 = 9.",
+      "5 × 2 = 10; 5 × 3 = 15.",
+      "7 × 3 = 21."
+    ],
+    "explanation": "Each row contains n, 2n, and 3n."
+  },
+  {
+    "id": "MR124",
+    "category": "matrix_reasoning",
+    "difficulty": 2,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          1,
+          4,
+          8
+        ],
+        [
+          2,
+          5,
+          10
+        ],
+        [
+          3,
+          6,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 12
+      },
+      {
+        "id": "B",
+        "value": 11
+      },
+      {
+        "id": "C",
+        "value": 13
+      },
+      {
+        "id": "D",
+        "value": 14
+      }
+    ],
+    "answerId": "A",
+    "hints": [
+      "Compare the columns.",
+      "The last column is double the middle column."
+    ],
+    "solutionSteps": [
+      "4 × 2 = 8.",
+      "5 × 2 = 10.",
+      "6 × 2 = 12."
+    ],
+    "explanation": "The third value is twice the second value."
+  },
+  {
+    "id": "MR125",
+    "category": "matrix_reasoning",
+    "difficulty": 1,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          3,
+          5
+        ],
+        [
+          4,
+          5,
+          9
+        ],
+        [
+          6,
+          7,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 12
+      },
+      {
+        "id": "B",
+        "value": 13
+      },
+      {
+        "id": "C",
+        "value": 14
+      },
+      {
+        "id": "D",
+        "value": 15
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Check the addition rule across each row.",
+      "Add the first and second values."
+    ],
+    "solutionSteps": [
+      "2 + 3 = 5.",
+      "4 + 5 = 9.",
+      "6 + 7 = 13."
+    ],
+    "explanation": "The third value is the sum of the first two."
+  },
+  {
+    "id": "MR126",
+    "category": "matrix_reasoning",
+    "difficulty": 2,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          3,
+          5,
+          15
+        ],
+        [
+          4,
+          6,
+          24
+        ],
+        [
+          5,
+          7,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 32
+      },
+      {
+        "id": "B",
+        "value": 30
+      },
+      {
+        "id": "C",
+        "value": 36
+      },
+      {
+        "id": "D",
+        "value": 35
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Compare the first two numbers with the third.",
+      "Multiply the first and second numbers."
+    ],
+    "solutionSteps": [
+      "3 × 5 = 15.",
+      "4 × 6 = 24.",
+      "5 × 7 = 35."
+    ],
+    "explanation": "The third value is the product of the first two."
+  },
+  {
+    "id": "MR127",
+    "category": "matrix_reasoning",
+    "difficulty": 3,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          6,
+          4
+        ],
+        [
+          3,
+          9,
+          6
+        ],
+        [
+          4,
+          12,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 10
+      },
+      {
+        "id": "B",
+        "value": 8
+      },
+      {
+        "id": "C",
+        "value": 7
+      },
+      {
+        "id": "D",
+        "value": 9
+      }
+    ],
+    "answerId": "B",
+    "hints": [
+      "Compare the second and third values with the first.",
+      "The middle is triple the first; the last is double the first."
+    ],
+    "solutionSteps": [
+      "2 × 3 = 6 and 2 × 2 = 4.",
+      "3 × 3 = 9 and 3 × 2 = 6.",
+      "4 × 2 = 8."
+    ],
+    "explanation": "Each row contains n, 3n, and 2n."
+  },
+  {
+    "id": "MR128",
+    "category": "matrix_reasoning",
+    "difficulty": 2,
+    "question": {
+      "type": "number_matrix",
+      "values": [
+        [
+          2,
+          4,
+          6
+        ],
+        [
+          3,
+          6,
+          9
+        ],
+        [
+          4,
+          8,
+          null
+        ]
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "value": 10
+      },
+      {
+        "id": "B",
+        "value": 14
+      },
+      {
+        "id": "C",
+        "value": 11
+      },
+      {
+        "id": "D",
+        "value": 12
+      }
+    ],
+    "answerId": "D",
+    "hints": [
+      "Compare the first and second values in each row.",
+      "The middle value is double the first; the last is triple the first."
+    ],
+    "solutionSteps": [
+      "2 × 2 = 4 and 2 × 3 = 6.",
+      "3 × 2 = 6 and 3 × 3 = 9.",
+      "4 × 3 = 12."
+    ],
+    "explanation": "Each row contains n, 2n, and 3n."
   }
 ]
 }
