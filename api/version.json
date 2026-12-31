@@ -1,0 +1,20 @@
+{
+  "android": {
+    "latestVersionCode": 3,
+    "latestVersionName": "1.0.2",
+    "minRequiredVersionCode": 3,
+    "forceUpdate": {
+      "title": "Update Required",
+      "message": "We've made critical improvements to keep your experience smooth. Please update to the latest version to continue.",
+      "primaryButtonText": "Update Now"
+    },
+    "optionalUpdate": {
+      "title": "New Update Available",
+      "message": "A fresh version is ready with new features, smoother animations, and bug fixes.",
+      "primaryButtonText": "Update",
+      "secondaryButtonText": "Later",
+      "cooldownHours": 72
+    },
+    "storeUrl": "https://play.google.com/store/apps/details?id=com.pragnio.app"
+  }
+}
