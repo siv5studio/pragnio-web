@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy – Pragnio</title>
   <style>
+    * {
+      box-sizing: border-box;
+    }
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -12,34 +15,81 @@
       color: #ffffff;
       min-height: 100vh;
       padding: 32px 16px;
-      box-sizing: border-box;
     }
     .card {
-      background: rgba(19, 32, 110, 0.82);
+      background: rgba(19, 32, 110, 0.85);
       border: 1px solid rgba(255, 255, 255, 0.22);
       border-radius: 24px;
-      padding: 32px 24px;
+      padding: 32px 28px;
       max-width: 720px;
       margin: 0 auto;
       box-shadow: 0 16px 36px rgba(10, 17, 66, 0.4);
     }
-    h1 { margin: 0 0 6px; font-size: 1.9rem; }
-    .meta { color: #FFD54F; font-weight: 700; font-size: 0.9rem; margin-bottom: 24px; }
-    h2 { color: #FFD54F; font-size: 1.15rem; margin-top: 24px; margin-bottom: 8px; }
-    p, li { color: #E2EBFF; line-height: 1.65; font-size: 0.95rem; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 8px; }
-    a { color: #FFD54F; font-weight: 600; }
-    .back-btn {
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+    .meta {
       display: inline-block;
-      margin-top: 24px;
-      background: #FFD54F;
-      color: #141E61;
-      text-decoration: none;
-      padding: 10px 20px;
-      border-radius: 999px;
+      color: #FFD54F;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.85rem;
+      background: rgba(255, 213, 79, 0.12);
+      padding: 4px 10px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      color: #FFD54F;
+      font-size: 1.1rem;
+      margin-top: 26px;
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+    p, li {
+      color: #E2EBFF;
+      line-height: 1.6;
+      font-size: 0.94rem;
+    }
+    ul {
+      padding-left: 18px;
+      margin-top: 8px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    a {
+      color: #FFD54F;
+      font-weight: 600;
+      text-decoration: underline;
+    }
+
+    /* Mobile & In-App WebView Optimization */
+    @media (max-width: 600px) {
+      body {
+        background: #13206E; /* Solid deep navy prevents harsh gradient banding while scrolling */
+        padding: 0;
+      }
+      .card {
+        background: transparent;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        padding: 20px 18px 48px 18px; /* Extra bottom padding clears Android gesture bar */
+        max-width: 100%;
+      }
+      h1 {
+        font-size: 1.45rem;
+      }
+      h2 {
+        font-size: 1.05rem;
+        margin-top: 22px;
+      }
+      p, li {
+        font-size: 0.92rem;
+        line-height: 1.58;
+      }
     }
   </style>
 </head>
